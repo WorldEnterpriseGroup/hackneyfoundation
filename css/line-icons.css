@@ -2,6 +2,7 @@
 
 @font-face {
   font-family: "outlined-iconset";
+  font-display: swap;
   src:url("fonts/outlined-iconset.eot");
   src:url("fonts/outlined-iconset.eot?#iefix") format("embedded-opentype"),
     url("fonts/outlined-iconset.woff") format("woff"),
