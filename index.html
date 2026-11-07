@@ -16,6 +16,12 @@
   ================================================== -->
 <link href="css/bootstrap.css" rel="stylesheet" type="text/css">
 <link href="css/bootstrap-theme.css" rel="stylesheet" type="text/css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="css/font-awesome.css" rel="stylesheet" type="text/css">
+<link href="css/line-icons.css" rel="stylesheet" type="text/css">
+<link href="css/animations.css" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Lato:300,300italic,400,400italic,700,700italic|Playfair+Display:400,400italic,700,700italic|Dosis&display=swap" rel="stylesheet" type="text/css">
 <link href="css/style.css" rel="stylesheet" type="text/css">
 <link href="vendor/magnific/magnific-popup.css" rel="stylesheet" type="text/css">
 <link href="vendor/owl-carousel/css/owl.carousel.css" rel="stylesheet" type="text/css">
@@ -24,6 +30,10 @@
 <link href="css/custom.css" rel="stylesheet" type="text/css"><!-- CUSTOM STYLESHEET FOR STYLING -->
 <!-- Color Style -->
 <link href="colors/color1.css" rel="stylesheet" type="text/css">
+<!-- Hero slide 1 is a CSS background (found late by the parser): fetch it early -->
+<link rel="preload" as="image" href="images/slide4.webp" fetchpriority="high">
+<style>/* width/height attributes only reserve the aspect ratio; display height stays automatic */
+:where(img[width][height]){height:auto}</style>
 <!-- SCRIPTS
   ================================================== -->
 <script src="js/modernizr.js"></script><!-- Modernizr -->
@@ -79,14 +89,14 @@
                                             	<ul>
                                                 	<li>
                                                     	<a href="single-post.html" class="media-box">
-                                                            <img src="images/post1.jpg" alt="">
+                                                            <img src="images/post1.webp" width="600" height="400" loading="lazy" decoding="async" alt="">
                                                         </a>
                                                 		<h5><a href="single-post.html">Hackney Foundation Can Change A Million Lives</a></h5>
                                                 		<span class="meta-data grid-item-meta">Posted on 11th Dec, 2015</span>
                                                     </li>
                                                 	<li>
                                                     	<a href="single-post.html" class="media-box">
-                                                            <img src="images/post3.jpg" alt="">
+                                                            <img src="images/post3.webp" width="600" height="400" loading="lazy" decoding="async" alt="">
                                                         </a>
                                                 		<h5><a href="single-post.html">Donate your woolens this winter</a></h5>
                                                 		<span class="meta-data grid-item-meta">Posted on 11th Dec, 2015</span>
@@ -99,7 +109,7 @@
                                             <ul class="widget_recent_causes">
                                                 <li>
                                                     <a href="#" class="cause-thumb">
-                                                        <img src="images/cause1.jpg" alt="" class="img-thumbnail">
+                                                        <img src="images/cause1.webp" width="200" height="200" loading="lazy" decoding="async" alt="" class="img-thumbnail">
                                                         <div class="cProgress" data-complete="88" data-color="42b8d4">
                                                             <strong></strong>
                                                         </div>
@@ -109,7 +119,7 @@
                                                 </li>
                                                 <li>
                                                     <a href="#" class="cause-thumb">
-                                                        <img src="images/cause5.jpg" alt="" class="img-thumbnail">
+                                                        <img src="images/cause5.webp" width="200" height="200" loading="lazy" decoding="async" alt="" class="img-thumbnail">
                                                         <div class="cProgress" data-complete="75" data-color="42b8d4">
                                                             <strong></strong>
                                                         </div>
@@ -121,7 +131,7 @@
                                         </div>
                                         <div class="col-md-3 megamenu-col">
                                         	<span class="megamenu-sub-title"><i class="fa fa-star"></i> Featured Video</span> 
-                                            <div class="fw-video"><iframe src="https://player.vimeo.com/video/62947247" width="500" height="275"></iframe></div>
+                                            <div class="fw-video"><iframe src="https://player.vimeo.com/video/62947247" width="500" height="275" loading="lazy"></iframe></div>
                                         </div>
                                     </div>
                                 </div>
@@ -138,7 +148,7 @@
     	<!-- Start Hero Slider -->
       	<div class="flexslider heroflex hero-slider" data-autoplay="yes" data-pagination="no" data-arrows="yes" data-style="fade" data-pause="yes">
             <ul class="slides">
-                <li class="parallax" style="background-image:url(images/slide4.jpg)">
+                <li class="parallax" style="background-image:url(images/slide4.webp)">
                 	<div class="flex-caption">
                     	<div class="container">
                         	<div class="flex-caption-table">
@@ -153,7 +163,7 @@
                         </div>
                     </div>
                 </li>
-                <li class="parallax" style="background-image:url(images/slide2.jpg)">
+                <li class="parallax" style="background-image:url(images/slide2.webp)">
                 	<div class="flex-caption">
                     	<div class="container">
                         	<div class="flex-caption-table">
@@ -167,7 +177,7 @@
                         </div>
                     </div>
                 </li>
-                <li class="parallax" style="background-image:url(images/slide3.jpg)">
+                <li class="parallax" style="background-image:url(images/slide3.webp)">
                 	<div class="flex-caption">
                     	<div class="container">
                         	<div class="flex-caption-table">
@@ -223,7 +233,7 @@
                                     <div class="grid-item cause-grid-item small-business format-standard">
                                         <div class="grid-item-inner">
                                             <a href="single-cause.html" class="media-box">
-                                                <img src="images/causeg1.jpg" alt="">
+                                                <img src="images/causeg1.webp" width="600" height="400" loading="lazy" decoding="async" alt="">
                                             </a>
                                             <div class="grid-item-content">
                                                 <a class="cProgress" data-complete="88" data-color="F23827" data-toggle="tooltip" data-original-title="10 days left"><strong></strong></a>
@@ -238,7 +248,7 @@
                                     <div class="grid-item cause-grid-item small-business format-standard">
                                         <div class="grid-item-inner">
                                             <a href="single-cause.html" class="media-box">
-                                                <img src="images/causeg2.jpg" alt="">
+                                                <img src="images/causeg2.webp" width="600" height="400" loading="lazy" decoding="async" alt="">
                                             </a>
                                             <div class="grid-item-content">
                                                 <a class="cProgress" data-complete="52" data-color="F6BB42" data-toggle="tooltip" data-original-title="25 days left"><strong></strong></a>
@@ -253,7 +263,7 @@
                                     <div class="grid-item cause-grid-item small-business format-standard">
                                         <div class="grid-item-inner">
                                             <a href="single-cause.html" class="media-box">
-                                                <img src="images/causeg5.jpg" alt="">
+                                                <img src="images/causeg5.webp" width="600" height="400" loading="lazy" decoding="async" alt="">
                                             </a>
                                             <div class="grid-item-content">
                                                 <a class="cProgress" data-complete="75" data-color="8CC152" data-toggle="tooltip" data-original-title="65 days left"><strong></strong></a>
@@ -268,7 +278,7 @@
                                     <div class="grid-item cause-grid-item small-business format-standard">
                                         <div class="grid-item-inner">
                                             <a href="single-cause.html" class="media-box">
-                                                <img src="images/causeg6.jpg" alt="">
+                                                <img src="images/causeg6.webp" width="600" height="400" loading="lazy" decoding="async" alt="">
                                             </a>
                                             <div class="grid-item-content">
                                                 <a class="cProgress" data-complete="88" data-color="8CC152" data-toggle="tooltip" data-original-title="70 days left"><strong></strong></a>
@@ -283,7 +293,7 @@
                                     <div class="grid-item cause-grid-item small-business format-standard">
                                         <div class="grid-item-inner">
                                             <a href="single-cause.html" class="media-box">
-                                                <img src="images/causeg3.jpg" alt="">
+                                                <img src="images/causeg3.webp" width="600" height="400" loading="lazy" decoding="async" alt="">
                                             </a>
                                             <div class="grid-item-content">
                                                 <a class="cProgress" data-complete="20" data-color="8CC152" data-toggle="tooltip" data-original-title="102 days left"><strong></strong></a>
@@ -298,7 +308,7 @@
                                     <div class="grid-item cause-grid-item small-business format-standard">
                                         <div class="grid-item-inner">
                                             <a href="single-cause.html" class="media-box">
-                                                <img src="images/causeg4.jpg" alt="">
+                                                <img src="images/causeg4.webp" width="600" height="400" loading="lazy" decoding="async" alt="">
                                             </a>
                                             <div class="grid-item-content">
                                                 <a class="cProgress" data-complete="50" data-color="8CC152" data-toggle="tooltip" data-original-title="105 days left"><strong></strong></a>
@@ -385,29 +395,29 @@
                             <div class="gallery-updates cols2 clearfix">
                                 <ul>
                                     <li class="format-image grid-item">
-                                        <a href="images/gallery1.jpg" class="media-box magnific-image"> <img src="images/gallery1.jpg" alt=""> </a>
+                                        <a href="images/gallery1.webp" class="media-box magnific-image"> <img src="images/gallery1.webp" width="600" height="400" loading="lazy" decoding="async" alt=""> </a>
                                     </li>
                                     <li class="format-gallery grid-item">
                                         <div class="media-box">
                                             <div class="flexslider galleryflex" data-autoplay="yes" data-pagination="no" data-arrows="yes" data-style="slide" data-pause="yes">
                                                 <ul class="slides">
-                                                    <li class="item"><a href="images/gallery2.jpg" class="popup-image"><img src="images/gallery2.jpg" alt=""></a></li>
-                                                    <li class="item"><a href="images/gallery3.jpg" class="popup-image"><img src="images/gallery3.jpg" alt=""></a></li>
+                                                    <li class="item"><a href="images/gallery2.webp" class="popup-image"><img src="images/gallery2.webp" width="600" height="400" loading="lazy" decoding="async" alt=""></a></li>
+                                                    <li class="item"><a href="images/gallery3.webp" class="popup-image"><img src="images/gallery3.webp" width="600" height="400" loading="lazy" decoding="async" alt=""></a></li>
                                                 </ul>
                                             </div>
                                         </div>
                                     </li>
                                     <li class="format-link grid-item">
-                                        <a href="http://www.google.com/" target="_blank" class="media-box"> <img src="images/gallery4.jpg" alt=""> </a>
+                                        <a href="http://www.google.com/" target="_blank" class="media-box"> <img src="images/gallery4.webp" width="600" height="400" loading="lazy" decoding="async" alt=""> </a>
                                     </li>
                                     <li class="format-video grid-item">
-                                        <a href="https://vimeo.com/47532705" class="media-box magnific-video"> <img src="images/gallery6.jpg" alt=""> </a>
+                                        <a href="https://vimeo.com/47532705" class="media-box magnific-video"> <img src="images/gallery6.webp" width="600" height="400" loading="lazy" decoding="async" alt=""> </a>
                                     </li>
                                     <li class="grid-item format-image">
-                                        <a href="images/event1.jpg" class="media-box magnific-image"> <img src="images/event1.jpg" alt=""> </a>
+                                        <a href="images/event1.webp" class="media-box magnific-image"> <img src="images/event1.webp" width="800" height="533" loading="lazy" decoding="async" alt=""> </a>
                                     </li>
                                     <li class="grid-item format-image">
-                                        <a href="images/staff1.jpg" class="media-box magnific-image"> <img src="images/staff1.jpg" alt=""> </a>
+                                        <a href="images/staff1.webp" class="media-box magnific-image"> <img src="images/staff1.webp" width="600" height="400" loading="lazy" decoding="async" alt=""> </a>
                                     </li>
                                 </ul>
                                 <div class="gallery-updates-overlay">
@@ -419,7 +429,7 @@
                 </div>
             </div>
             
-            <div class="parallax parallax6 padding-tb100" style="background-image:url(images/parallax5.jpg)">
+            <div class="parallax parallax6 padding-tb100" style="background-image:url(images/parallax5.webp)">
             	<div class="container">
                     <div class="parallax-text-block pull-right">
                         <h3>Puerto Rico Has Been Seriously Devastated</h3>
@@ -441,7 +451,7 @@
                             <li class="item">
                                 <div class="row">
                                     <div class="col-md-6">
-                                        <img src="images/causeg3.jpg" alt="" class="img-responsive">
+                                        <img src="images/causeg3.webp" width="600" height="400" loading="lazy" decoding="async" alt="" class="img-responsive">
                                     </div>
                                     
                                     <div class="col-md-6">
@@ -462,7 +472,7 @@
                             <li class="item">
                                 <div class="row">
                                     <div class="col-md-6">
-                                        <img src="images/event2.jpg" alt="" class="img-responsive">
+                                        <img src="images/event2.webp" width="600" height="400" loading="lazy" decoding="async" alt="" class="img-responsive">
                                     </div>
                                     
                                     <div class="col-md-6">
@@ -509,7 +519,7 @@
                 </div>
            	</div>
             
-               <div class="parallax parallax5 parallax-light text-align-center padding-tb100" style="background-image:url(images/parallax6.jpg)">
+               <div class="parallax parallax5 parallax-light text-align-center padding-tb100" style="background-image:url(images/parallax6.webp)">
             	<h2>Making someone smile is the most<br>beautiful thing in this world</h2>
                 <a href="#" class="parallax-icon-link"><i class="fa fa-5x fa-play-circle-o"></i></a>
             </div>
@@ -530,7 +540,7 @@
                                             <div class="grid-item blog-grid-item format-standard">
                                                 <div class="grid-item-inner">
                                                     <a href="single-event.html" class="media-box">
-                                                        <img src="images/post1.jpg" alt="">
+                                                        <img src="images/post1.webp" width="600" height="400" loading="lazy" decoding="async" alt="">
                                                     </a>
                                                     <div class="grid-item-content">
                                                         <h3 class="post-title"><a href="single-post.html">Hackney Foundation Can Change A Million Lives</a></h3>
@@ -543,7 +553,7 @@
                                             <div class="grid-item blog-grid-item format-standard">
                                                 <div class="grid-item-inner">
                                                     <a href="single-event.html" class="media-box">
-                                                        <img src="images/post3.jpg" alt="">
+                                                        <img src="images/post3.webp" width="600" height="400" loading="lazy" decoding="async" alt="">
                                                     </a>
                                                     <div class="grid-item-content">
                                                         <h3 class="post-title"><a href="single-post.html">Donate your woolens this winter</a></h3>
@@ -556,7 +566,7 @@
                                             <div class="grid-item blog-grid-item format-standard">
                                                 <div class="grid-item-inner">
                                                     <a href="single-event.html" class="media-box">
-                                                        <img src="images/post2.jpg" alt="">
+                                                        <img src="images/post2.webp" width="600" height="400" loading="lazy" decoding="async" alt="">
                                                     </a>
                                                     <div class="grid-item-content">
                                                         <h3 class="post-title"><a href="single-post.html">How to survive the tough path of life</a></h3>
@@ -569,7 +579,7 @@
                                             <div class="grid-item blog-grid-item format-standard">
                                                 <div class="grid-item-inner">
                                                     <a href="single-event.html" class="media-box">
-                                                        <img src="images/post3.jpg" alt="">
+                                                        <img src="images/post3.webp" width="600" height="400" loading="lazy" decoding="async" alt="">
                                                     </a>
                                                     <div class="grid-item-content">
                                                         <h3 class="post-title"><a href="single-post.html">Donate your woolens this winter</a></h3>
@@ -595,7 +605,7 @@
         </div>
     </div>
     <!-- Site Footer -->
-    <div class="site-footer parallax parallax3" style="background-image:url(images/parallax3.jpg)">
+    <div class="site-footer parallax parallax3" style="background-image:url(images/parallax3.webp)">
     	<div class="container">
         	<div class="row">
             	<div class="col-md-4 col-sm-4">
