@@ -4,44 +4,6 @@ jQuery(function($){
 var BORNTOGIVE = window.BORNTOGIVE || {};
 
 /* ==================================================
-	Contact Form Validations
-================================================== */
-	BORNTOGIVE.ContactForm = function(){
-		$('.contact-form').each(function(){
-			var formInstance = $(this);
-			formInstance.submit(function(){
-		
-			var action = $(this).attr('action');
-		
-			$("#message").slideUp(750,function() {
-			$('#message').hide();
-		
-			$('#submit')
-				.after('<img src="images/assets/ajax-loader.gif" class="loader" />')
-				.attr('disabled','disabled');
-		
-			$.post(action, {
-				fname: $('#fname').val(),
-				lname: $('#lname').val(),
-				email: $('#email').val(),
-				phone: $('#phone').val(),
-				comments: $('#comments').val()
-			},
-				function(data){
-					document.getElementById('message').innerHTML = data;
-					$('#message').slideDown('slow');
-					$('.contact-form img.loader').fadeOut('slow',function(){$(this).remove()});
-					$('#submit').removeAttr('disabled');
-					if(data.match('success') != null) $('.contact-form').slideUp('slow');
-		
-				}
-			);
-			});
-			return false;
-		});
-		});
-	}
-/* ==================================================
 	Scroll Functions
 ================================================== */
 	BORNTOGIVE.scrollToTop = function(){
@@ -426,7 +388,6 @@ var BORNTOGIVE = window.BORNTOGIVE || {};
    Init Functions
 ================================================== */
 $(document).ready(function(){
-	BORNTOGIVE.ContactForm();
 	BORNTOGIVE.scrollToTop();
 	BORNTOGIVE.accordion();
 	BORNTOGIVE.toggle();
@@ -443,7 +404,6 @@ $(document).ready(function(){
 	BORNTOGIVE.pricingTable();
 	BORNTOGIVE.MobileMenu();
 	BORNTOGIVE.CProgress();
-	$('.selectpicker').selectpicker({container:'body'});
 	WWHGetter();
 	// apply matchHeight to each item container's items
 	$('.content').each(function() {
@@ -479,13 +439,6 @@ $('.scrollto').on("click", function(){
 
 // FITVIDS
 $(".fw-video, .post-media").fitVids();
-
-//Donation Modal
-$('.predefined-amount input[name=donation-amount]:checked').parent('label').addClass("selected");
-$('.predefined-amount input[name=donation-amount]').on('click',function() {
-	$('.predefined-amount input[name=donation-amount]:not(:checked)').parent('label').removeClass("selected");
-	$(this).parent('label').addClass("selected");
-});
 
 $(window).load(function(){
 	$(".format-image").each(function(){
